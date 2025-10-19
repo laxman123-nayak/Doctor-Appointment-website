@@ -1,0 +1,2642 @@
+*{  
+    margin: 0px;
+    border: border-box;
+    font-family: system-ui, 'Helvetica Neue', sans-serif;
+}
+body{
+    background-color: aliceblue;
+}
+#header{
+    height: 120px;
+    background-color:#ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#innerheader{
+    height: 100px;
+    width: 98%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+}
+#insidedivone{
+    height: 51px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#logo{
+    height: 51px;
+    width: 165px;
+    background-image: url("Skedoclogo.png");
+    background-size: cover;
+    background-position: center;
+    display: inline-block;
+    margin-left: 20px;
+}
+#searchdiv{
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 550px;
+    margin-left: 30px;
+    border-radius: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10);
+    border: 1px solid transparent;
+}
+#searchdiv:hover{
+   border: 1px solid rgb(0, 149, 255); 
+}
+#location{
+    height: 48px;
+    width: 35px;
+    display: inline-block;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #8e8e8e;
+    padding-left: 10px;
+    font-size: 16px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+}
+#wrongicon{
+   height: 48px;
+    width: 25px;
+    background-color: #ffffff;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #c2c2c2;
+    font-size: 15px;
+    padding-right: 6px;
+    border-right: 1px solid rgb(202, 202, 202);
+}
+#SelectyourCity{
+    background-color: #ffffff;
+    width: 125px;
+    height: 46px;
+    font-size: 15px;
+    color: #4c4c4c;
+    border: none;
+}
+#placeholder{
+width: 100%;
+height: 46px;
+border: none;
+padding-left: 10px;
+font-size: 13px;
+}
+#Searchicon{
+    width: 55px;
+    height: 48px;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    padding-right: 10px;
+    color: rgb(255, 153, 0);
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+#outersingindiv{
+    height: 35px;
+    width: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+}
+#LoginRegister{
+    color: #100C08;
+    font-size: 12px;
+    font-weight: 500;
+    height: 15px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#LoginRegister:hover{
+    color: rgb(255, 145, 0);
+}
+#telephonenumber{
+    height: 35px;
+    width: 100%;
+    background-color: rgb(0, 0, 172);
+    color: #ffffff;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    font-size: 12px;
+}
+#telephonenumber:hover{
+    background-color: rgb(0, 4, 255);
+}
+#navnumber{
+  font-size: 11px;
+  padding-left: 7px;
+}
+#insidedivtwo{                                            /*insidedivtwo */
+    height: 37px;
+    width: 100%;
+    padding-top: 5px;
+}
+#innerdivtwo{
+    height: 37px;
+    width: 640px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-left: 19px;
+}
+#for{
+   height: 37px;
+   width: 30px;
+   font-size: 12px;
+   font-weight: 400;
+   color: #222222;
+   display: flex;
+   justify-content: flex-start;
+   align-items: center;
+}
+#Doctors{
+    height: 37px;
+    width: 60px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #222222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Doctors:hover{
+    color: rgb(255, 145, 0);
+}
+#Hospitals{
+     height: 37px;
+    width: 100px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #222222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Hospitals:hover{
+    color: rgb(255, 145, 0);
+}
+#Surgeries{
+     height: 37px;
+    width: 70px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #222222;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#Surgeries:hover{
+    color: rgb(255, 145, 0);
+}
+#HealthArticles{
+     height: 37px;
+    width: 95px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #222222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#HealthArticles:hover{
+    color: rgb(255, 145, 0);
+}
+#MedicalQuestions{
+     height: 37px;
+    width: 120px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #222222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#MedicalQuestions:hover{
+    color: rgb(255, 145, 0);
+}
+#HealthQuiz{
+     height: 37px;
+    width: 85px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #222222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#HealthQuiz:hover{
+    color: rgb(255, 145, 0);
+}
+#AskDoctor{
+     height: 37px;
+    width: 90px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #222222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#AskDoctor:hover{
+    color: rgb(255, 145, 0);
+}
+#herosection{                                                            /*herosection */
+    height: 324px;
+    width: 100%;
+    background-color: #ffffff;
+    margin-top: 10px;
+    display: flex;
+    background: linear-gradient(to right, #fff4e0 0%, #ffffff 50%, #d4f3ff 100%);
+}
+#leftside{
+    width: 665px;
+    height: 324px;
+    background-image: url("herosection\ lab\ image.webp");
+    background-size: 10;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+#heroinformation{
+    height: 200px;
+    width: 665px;
+    margin-left: 30px;
+    margin-top: 20px;
+    backdrop-filter: blur(1px)
+}
+#heroinformationheading{
+    color: #05559E;
+    font-size: 24px;
+}
+#Skedocconnectsspecialist{
+    font-size: 13px;
+    font-weight: 500;
+    color: #707070;
+    padding-top: 8px;
+}
+#Justenterlocation{
+    font-size: 12px;
+    color: #384255;
+    padding-top: 8px;
+}
+#knowmorebutton{
+    height: 33px;
+    width: 120px;
+    background-color: #05559E;
+    border-radius: 20px;
+    margin-top: 18px;
+    display: inline-block;
+    text-align: center;
+    align-content: center;
+    justify-content: center;
+}
+.anchor{
+    text-decoration: none;
+}
+#knowmore{
+    font-size: 12px;
+    color: #ffffff;
+    font-weight: 600;
+    display: inline-block;
+    padding-bottom: 6px;
+}
+#rightarrow{
+    color: #ffffff;
+    font-size: 12px;
+    padding-top: 2.5px;
+    padding-left: 5px;
+    display: inline-block;
+}
+#knowmorebutton:hover{
+    background-color: #1796e6;
+}
+#rightside{
+    width: 100%;
+    height: 100%;
+    background-image: url("Doctore\ image.png");
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position-y: 8px;
+    background-position-x: 75px;
+}
+#findverifidedoctore{
+    height: 58px;
+    width: 171px;
+    position: relative;
+    top: 80px;
+}
+#FindDoctorstext{
+    font-size: 12px;
+    color: #384255;
+}
+#FindDoctorsimage{
+    height: 35px;
+    width: 100%;
+    margin-top: 7px;
+    background-image: url("moreDoctors.svg");
+    background-size: 95%;
+    background-repeat: no-repeat;
+} 
+#onlinebookCategory{                             /* onlinebookCategory */
+   height: 543px;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   background-color: #ffffff;
+   align-items: center;
+   padding-top: 3rem;
+   padding-bottom: 3rem;
+}
+#bookCategorydiv{
+   height: 543px;
+   width: 95%;
+}
+#BookDoctor{
+    height: 58px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+#Bookdiv{
+    height: 58px;
+    width: 400px;
+}
+#BookDoctorheading1{
+    font-size: 22px;
+    color: #100C08;
+}
+#AppointmentOnline{
+    font-size: 22px;
+    color: #f16823;
+}
+#BookDoctorheading2{
+    font-size: 11.25px;
+    color: #384255;
+    font-weight: 400;
+    padding-top: 5px;
+}
+#Appointment{
+    height: 58px;
+    width: 240px;
+    border-radius: 5px;
+    background-color: #005294;
+    display: flex;
+}
+#callicon{
+    color: #ffffff;
+    font-size: 22px;
+    height: 58px;
+    width: 40px;
+    align-content: center;
+    margin-left: 10px;
+}
+#telenumber{
+    height: 58px;
+    width: 100%;
+    font-size: 12px;
+    align-content: center;
+}
+#CallforanAppointment{
+    font-size: 11.25px;
+    color: #F8F9FA;
+    font-weight: 500;
+    padding-left: 10px;
+}
+#number123{
+    font-size: 13.5px;
+    color: #ffffff;
+    font-weight: 700;
+    padding-left: 10px;
+    padding-top: 2px;
+}
+#Particulardoctordiv{
+    width: 100%;
+    height: 500px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+#Allergiesdiv{                                     /* categoryimage1*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage1{
+    height: 50px;
+    width: 50px;
+    background-image: url("Medical\ Icons\ Grid\ in\ Peach\ &\ Gray\ all.png");
+    background-size: 70%;
+    margin-left: 5px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #f8f6f6;
+    border-radius: 50%;
+    margin-top: 6px;
+}
+#categorytext1{
+    font-size: 12.5px;
+    height: 62px;
+    width: 52px;
+    align-content: center;
+    margin-left: 10px;
+}
+#categoryicon1{
+    height:62px;
+    width: 20px;
+    align-content: center;
+    margin-left: 85px;
+    font-size: 13px;
+}
+.categoryeffects:hover{
+    background: linear-gradient(to right, #fff4e0 0%, #ffffff 50%, #d4f3ff 100%);
+    box-shadow: 0 4px 20px rgba(108, 108, 108, 0.2);
+    border: 1.5px solid rgb(124, 174, 255);
+    font-weight: 400;
+    color: #ff6f00;
+    transform: scale(1.09);
+    transition-timing-function: linear;
+    transition-duration: 0.5s;
+}
+#cardiologydoctorsdiv{                                 /* categoryimage2*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage2{
+    height: 50px;
+    width: 50px;
+    margin-left: 5px;
+    border-radius: 50%;
+    background-image: url("heart\ icon2.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+     margin-top: 6px;
+}
+#categorytext2{
+  font-size: 12.5px;
+  height: 62px;
+  width: 52px;
+  margin-left: 10px;
+  align-content: center;
+}
+#categoryicon2{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 85px;
+}
+#CTsurgurydiv{                                 /* categoryimage3*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage3{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("heart\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext3{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  margin-left: 10px;
+  align-content: center;
+}
+#categoryicon3{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Cosmetologydiv{                                 /* categoryimage4*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage4{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-image: url("Cosmetology\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext4{
+  font-size: 12.5px;
+  height: 62px;
+  width: 52px;
+  margin-left: 10px;
+  align-content: center;
+}
+#categoryicon4{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 85px;
+}
+#Dermatologydiv{                                 /* categoryimage5*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage5{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Dermatology\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext5{
+  font-size: 12.5px;
+  height: 62px;
+  width: 52px;
+  margin-left: 10px;
+  align-content: center;
+}
+#categoryicon5{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 85px;
+}
+#Endocrinologydiv{                                 /* categoryimage6*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage6{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Endocirnology\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext6{
+  font-size: 12.5px;
+  height: 62px;
+  width: 52px;
+  margin-left: 10px;
+  align-content: center;
+}
+#categoryicon6{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 85px;
+}
+#ENTdiv{                                 /* categoryimage7*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage7{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("ENT\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext7{
+  font-size: 12.5px;
+  height: 62px;
+  width: 52px;
+  margin-left: 10px;
+  align-content: center;
+}
+#categoryicon7{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 85px;
+}
+#GastroMedicaldiv{                                 /* categoryimage8*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage8{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Gastro\ Medical\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext8{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  margin-left: 10px;
+  align-content: center;
+}
+#categoryicon8{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#GastroSurgicaldiv{                                 /* categoryimage9*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage9{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Gastro\ Surgical\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext9{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  text-align: start;
+  margin-left: 10px;
+  align-content: center;
+}
+#categoryicon9{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#GeneralMedicinediv{                                 /* categoryimage10*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage10{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("General\ Medicine\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext10{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon10{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#GeneralSurgerydiv{                                 /* categoryimage11*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage11{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("General\ Surgery\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext11{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  text-align: start;
+  margin-left: 10px;
+  align-content: center;
+}
+#categoryicon11{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Gynaecologydiv{                                 /* categoryimage12*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage12{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Gynecology\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext12{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon12{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Haematologydiv{                                 /* categoryimage13*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage13{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Haematology\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext13{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  text-align: start;
+  margin-left: 10px;
+  align-content: center;
+}
+#categoryicon13{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Nephrologydiv{                                 /* categoryimage14*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage14{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Nephrology\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext14{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon14{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Neurologydiv{                                 /* categoryimage15*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage15{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Neurology\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext15{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon15{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Neurosurgerydiv{                                 /* categoryimage16*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage16{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("neuro\ surgen\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext16{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  text-align: start;
+  margin-left: 10px;
+  align-content: center;
+}
+#categoryicon16{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Nutritiondiv{                                 /* categoryimage17*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage17{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Nutrition\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext17{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon17{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Oncologydiv{                                 /* categoryimage18*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage18{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Oncology\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext18{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon18{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Ophthalmologydiv{                                 /* categoryimage19*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage19{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Ophthalmalogy\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext19{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon19{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Orthopaedicsdiv{                                 /* categoryimage20*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage20{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Orthopaedics\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext20{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon20{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Paediatricsdiv{                                 /* categoryimage21*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage21{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Paediatrics\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext21{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon21{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Physiotherapydiv{                                 /* categoryimage22*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage22{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Physiotherapy\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext22{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon22{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#PlasticSurgerydiv{                                 /* categoryimage23*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage23{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("plastic\ surgery\ skedoc.png");
+    background-color: #f8f6f6;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext23{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon23{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Psychiatrydiv{                                 /* categoryimage24*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage24{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("hand\ brain\ skedoc.png");
+    background-color: #f8f6f6;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext24{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon24{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Pulmonologydiv{                                 /* categoryimage25*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage25{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("lungs\ image\ skedoc.png");
+    background-color: #f8f6f6;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext25{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon25{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Rheumatologydiv{                                 /* categoryimage26*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage26{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("two\ boans\ skedoc.png");
+    background-color: #f8f6f6;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext26{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon26{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#SpineSurgerydiv{                                 /* categoryimage27*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage27{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("machine\ skedoc.png");
+    background-color: #f8f6f6;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext27{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon27{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Transplantdiv{                                 /* categoryimage28*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage28{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("double\ heart.png");
+    background-color: #f8f6f6;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext28{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon28{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#Urologydiv{                                 /* categoryimage29*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage29{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Urology\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext29{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon29{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#VascularSurgerydiv{                                 /* categoryimage30*/
+    height: 62px;
+    width: 227px;
+    border-radius: 4px;
+    border: 1.5px solid rgb(216, 216, 216);
+    display: flex;
+}
+#categoryimage30{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-image: url("Vascular\ Surgery\ icon.png");
+    background-color: #f8f6f6;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 6px;
+}
+#categorytext30{
+  font-size: 12.5px;
+  height: 62px;
+  width: 120px;
+  align-content: center;
+  text-align: start;
+  margin-left: 10px;
+}
+#categoryicon30{
+    height: 62px;
+    width: 20px;
+    font-size: 13px;
+    align-content: center;
+    margin-left: 20px;
+}
+#InstantOnlineDoctor{
+    font-size: 12px;
+    color: #384255;
+   padding-top: 10px;
+}
+#YourSolutiontoSurgeryouterdiv{                        /* YourSolutiontoSurgeryouterdiv*/
+    height: 740px;
+    width: 100%;
+    background: linear-gradient(135deg, #eef6f7, #ecf6fa);
+}
+#Skedocheading{
+    font-size: 21px;
+    color: #100C08;
+    font-weight: 700;
+    display: inline-block;
+    padding-left: 30px;
+    padding-top: 25px;
+}
+#YourSolution{
+    font-size: 21px;
+    color: #ff6f00;
+    font-weight: 700;
+    display: inline-block;
+}
+#Needassistancesubheading{
+    font-size: 12px;
+    color: #384255;
+    padding-left: 30px;
+    padding-top: 10px;
+    line-height: 22px;
+}
+#readmore{
+    color: #f16823;
+    font-weight: 500;
+}
+#subheadingsurgeries{
+    height: 40px;
+    width: 100%;
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#ProceduresSurgeries{
+    padding-left: 30px;
+}
+#viewallbutton{
+    height: 40px;
+    width: 120px;
+    color: #ffffff;
+    font-size: 13px;
+    background-color: #05559E;
+    margin-right: 30px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#righticon{
+    font-size: 10px;
+    padding-left: 5px;
+}
+#specialhoverouterdiv{
+    height: 181px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.specialhoverbox{
+    height: 181px;
+    width: 187px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: center;
+}
+#specialhoverimage1{
+    height: 120px;
+    width: 120px;
+    background-image: url("Beauty\ image.png");
+    background-size: cover;
+}
+#specialhovertext1{
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #05559E;
+    margin-top: 15px;
+    text-align: center;
+}
+#specialhoverimage2{
+    height: 120px;
+    width: 120px;
+    background-image: url("Breast\ image.png");
+    background-size: cover;
+}
+#specialhovertext2{
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #05559E;
+    margin-top: 15px;
+    text-align: center;
+}
+#specialhoverimage3{
+    height: 120px;
+    width: 120px;
+    background-image: url("Gastro\ image.png");
+    background-size: cover;
+}
+#specialhovertext3{
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #05559E;
+    margin-top: 15px;
+    text-align: center;
+}
+#specialhoverimage4{
+    height: 120px;
+    width: 120px;
+    background-image: url("Hair\ image.png");
+    background-size: cover;
+}
+#specialhovertext4{
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #05559E;
+    margin-top: 15px;
+    text-align: center;
+}
+#specialhoverimage5{
+    height: 120px;
+    width: 120px;
+    background-image: url("Skin\ image.png");
+    background-size: cover;
+}
+#specialhovertext5{
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #05559E;
+    margin-top: 15px;
+    text-align: center;
+}
+#specialhoverimage6{
+    height: 120px;
+    width: 120px;
+    background-color: #1796e6;
+    border-radius: 50%;
+    background-image: url("heart\ image.png");
+    background-size: cover;
+}
+#specialhovertext6{
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #05559E;
+    margin-top: 15px;
+    text-align: center;
+}
+.specialhoverbox:hover{
+    background-color: #ffffff;
+    text-align: center;
+    color: #100C08;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(108, 108, 108, 0.2);
+}
+#moredotsdiv{
+    height: 30px;
+    width: 100%;
+    margin-top: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#leftsidemore{
+    height: 7px;
+    width: 24px;
+    background-color: #B8B8B8;
+    border-radius: 5px;
+    margin-right: 4PX;
+}
+#Rightsidemore{
+    height: 7px;
+    width: 7px;
+    background-color: #3E3E3E;
+    border-radius: 5PX;
+}
+#StatetheHospitalsouterdiv{
+    height: 105px;
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+#StateoftheArtHospitals{
+    height: 100px;
+    width: 358px;
+    border: 1.4px solid rgb(199, 199, 199);
+    border-radius: 8px;
+    margin-left: 5px;
+    background: linear-gradient(180deg, #ffffff, #e6fbf7);
+}
+#QualifiedSurgeons{
+    height: 100px;
+    width: 358px;
+    border: 1.4px solid rgb(199, 199, 199);
+    border-radius: 4px;
+    border-radius: 8px;
+    background:linear-gradient(180deg, #ffffff, #e4edf8)
+}
+#AdvancedMinimally{
+    height: 100px;
+    width: 358px;
+    border: 1.4px solid rgb(199, 199, 199);
+    border-radius: 4px;
+    margin-right: 5px;
+    border-radius: 8px;
+    background: linear-gradient(180deg, #ffffff, #efebf9);
+}
+.boxthreeheading{
+    font-size: 14px;
+    font-weight: 500;
+    color: #1E1E1E;
+    padding-left: 10px;
+    padding-top: 12px;
+}
+.boxthreeparagraph{
+    padding-left: 10px;
+    padding-top: 8px;
+    color: #1E1E1E;
+    font-size: 11px;
+    line-height: 18px;
+}
+#CommonSurgeries{
+    font-size: 13px;
+    color: #343434;
+    font-weight: 700;
+    padding-left: 30px;
+    padding-top: 12px;
+}
+#CommonSurgeriesouterdiv{
+    height: 95px;
+    width: 1075px;
+    margin-left: 30px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.CommonSurgerall{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #484848;
+    font-size: 12px;
+    border: 1px solid #05559E;
+    border-radius: 8px;
+}
+.CommonSurgerall:hover{
+    background-color: #05559E;
+    color: white;
+}
+a{
+    text-decoration: none;
+}
+#CommonSurgerdiv1{
+    height: 34px;
+    width: 102px;
+    border-radius: 5px;
+}
+#CommonSurgerdiv2{
+    height: 34px;
+    width: 95px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv3{
+    height: 34px;
+    width: 52px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv4{
+    height: 34px;
+    width: 122px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv5{
+    height: 34px;
+    width: 126px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv6{
+    height: 34px;
+    width: 87px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv7{
+    height: 34px;
+    width: 90px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv8{
+    height: 34px;
+    width: 87px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv9{
+    height: 34px;
+    width: 90px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv10{
+    height: 34px;
+    width: 90px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv11{
+    height: 34px;
+    width: 38px;
+}
+#CommonSurgerdiv12{
+    height: 34px;
+    width: 101px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv13{
+    height: 34px;
+    width: 83px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv14{
+    height: 34px;
+    width: 62px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv15{
+    height: 34px;
+    width: 93px;
+    margin-left: 12px;
+}
+#CommonSurgerdiv16{
+    height: 34px;
+    width: 98px;
+    margin-left: 12px;
+}
+#SurgeryEstimationbuttondiv{
+    height: 29px;
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+#Estimationcallbutton{
+  height: 29px;
+  width: 140px;
+  font-size: 12px;
+  border-radius: 20px;
+  background-color: #05559E;
+  color: #ffffff;
+  font-weight: 500;
+  border: none;
+  margin-right: 8px;
+}
+#Estimationcallbutton:hover{
+    background-color: #139aef;
+    transition-timing-function: linear;
+    transition-duration: 0.50s;
+}
+#Estimationbutton2{
+    height: 29px;
+    width: 160px;
+    font-size: 12px;
+    border-radius: 20px;
+    border: none;
+    background-color: #ef6a25;
+    font-weight: 500;
+    color: #ffffff;
+    margin-left: 8px;
+}
+#Estimationbutton2:hover{
+    background-color: #c95820;
+    transition-timing-function: linear;
+    transition-duration: 0.50s;
+}
+#HealthArticlesouterdiv{
+    height: 29px;
+    width: 100%;
+    display: flex;
+}
+#Healtharticles{
+    color: #ff5e0d;
+    font-size: 19.5px;
+    font-weight: 700;
+    margin-left: 30px;
+}
+#fromexperts{
+    font-size: 19.5px;
+    font-weight: 700;
+    color: #100C08;
+}
+#ReadMoreArticles{
+    height: 29px;
+    width: 155px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    background-color: #05559E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    margin-left: 767px;
+}
+#Trendingouterdiv{                                           /* Trendingouterdiv */
+    height: 35px;
+    width: 100%;
+    margin-top: 10px;
+    display: flex;
+    border-bottom: 1px solid rgb(194, 194, 194);
+    margin-left: 30px;
+}
+#Trending{
+    height: 35px;
+    width: 80px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #05559E;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#RecentlyPosted{
+height: 35px;
+width: 130px;
+font-size: 12px;
+color: #4A506E;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-left: 3px;
+font-weight: 400;
+border: 1px solid transparent;
+border-radius: 5px;
+}
+#RecentlyPosted:hover{
+ border: 1px solid rgb(177, 177, 177);
+}
+#MostRead{
+    height: 35px;
+    width: 76px;
+    font-size: 12px;
+    color: #4A506E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 400;
+    border: 1px solid transparent;
+    border-radius: 5px;
+}
+#MostRead:hover{
+ border: 1px solid rgb(177, 177, 177);
+}
+#specialdocterouterdiv{
+    height: 269px;
+    width: 100%;
+    /* background-color: pink; */
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#AhmedMohiuddindiv{                                              /*  AhmedMohiuddiv */
+    height: 243px;
+    width: 285px;
+    border-radius: 8px;
+    box-shadow: 0 5px 3px rgb(207, 207, 207);
+    justify-content: center;
+    overflow: hidden;
+}
+#AhmedMohiuddinimage1{ 
+    height: 139.73px;
+    width: 285px;
+    background-image: url("HbA1c\ test\ image.jpg");
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+#AhmedMohiuddinimage1:hover{
+    transform: scale(1.040);
+    transition-timing-function: linear;
+    transition-duration: 0.15s;
+}
+.subheading{
+    font-weight: 500;
+    color: #005294;
+    font-size: 13px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+#AhmedMohiuddinimage2{
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    background-color: pink;
+    margin-left: 10px;
+    background-image: url("AhmedMohiuddin\ skedoc.jpeg");
+    background-size: contain;
+    background-position: center;
+    display: inline-block;
+    position: relative;
+    top: 10px;
+}
+#Doctornameaddressdiv{
+    height: 45px;
+    width: 220px;
+    display: inline-block;
+    position: relative;
+    bottom: 2px;
+    left: 10px;
+}
+.imageandtextdiv{
+    height: 104px;
+    width: 285px;
+}
+.Doctorname{
+    font-size: 14px;
+    font-weight: 500;
+    color: #100C08;
+}
+.Address{
+    font-size: 12px;
+    color: #515151;
+}
+#ArnabPathakdiv{                                       /* ArnabPathakdiv */
+    height: 243px;
+    width: 285px;
+    border-radius: 8px;
+    box-shadow: 0 5px 3px rgb(207, 207, 207);
+    overflow: hidden;
+}
+#ArnabPathakimage1{
+    height: 139.73px;
+    width: 285px;
+    background-image: url("Baby\ image\ 2.jpg");
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+#ArnabPathakimage1:hover{
+   transform: scale(1.040);
+   transition-timing-function: linear;
+   transition-duration: 0.15s;
+}
+#ArnabPathakdivimage2{
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    background-image: url("Kolkata_7f5cfce2-8525-4282-9ec2-53accd42ffe7.png");
+    background-size: cover;
+    background-position: center;
+    border: 1px solid rgb(184, 184, 184);
+    margin-left: 10px;
+    display: inline-block;
+    position: relative;
+    top: 10px;
+}
+ #KrishnaPriyadiv{                              /* KrishnaPriyadiv */
+    height: 243px;
+    width: 285px;
+    border-radius: 8px;
+    box-shadow: 0 5px 3px rgb(207, 207, 207);
+    overflow: hidden;
+}
+#rishnPriyaKaukuntlaimage1{
+    height: 139.73px;
+    width: 285px;
+    background-image: url("Skedoc\ \ docter\ image\ 3.jpg");
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+#rishnPriyaKaukuntlaimage1:hover{
+    transform: scale(1.040);
+    transition-timing-function: linear;
+    transition-duration: 0.15s;
+}
+#KrishnaPriyaimage2{
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    background-image: url("Krishna_Priya\ Skedoc\ image.png");
+    background-size: cover;
+    background-position: center;
+    margin-left: 10px;
+    display: inline-block;
+    position: relative;
+    top: 10px;
+}
+#VenkateswaraKumardiv{
+    height: 243px;
+    width: 285px;
+    border-radius: 8px;
+    box-shadow: 0 5px 3px rgb(207, 207, 207);
+    overflow: hidden;
+}
+#VenkateswaraKumarimage1{
+    height: 139.73px;
+    width: 285px;
+    background-image: url("Endometrialimage.jpg");
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+#VenkateswaraKumarimage1:hover{
+    transform: scale(1.040);
+    transition-timing-function: linear;
+    transition-duration: 0.15s;
+}
+#VenkateswaraKumarimage2{
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    background-image: url("Dr__Venkateswara_Kumar_e1db753f-1b6e-4f3a-97e0-0093f1ccada8.jpeg");
+    background-size: cover;
+    background-position: center;
+    margin-left: 10px;
+    border:1px solid rgb(182, 182, 182);
+    display: inline-block;
+    position: relative;
+    top: 10px;
+}
+#threedoctorsimageouterdiv{
+    height: 544px;
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+}
+#threedoctorsimagediv{
+    height: 474px;
+    width: 484px;
+    margin-left: 30px;
+    background-image: url("3\ doctors\ Skedoc\ image.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#threedoctorsinfodiv{
+    height: 474px;
+    width: 643px;
+    margin-right: 70px;
+    padding-top: 10px;
+}
+#HealthcareServices{
+    font-size: 20px;
+    color: #f16823;
+    font-weight: 700;
+    display: inline-block;
+}
+#fromSkedoc{
+    font-size: 20px;
+    color: #100C08;
+    font-weight: 700;
+    display: inline-block;
+}
+#threedocterspecialdiv{                         /*   threedocterspecialdiv */
+    height: 320px;
+    width: 643px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.threedocterspecialdiv1{
+    height: 95px;
+    width: 321.5px;
+}
+.doctericonimagediv2{
+    height: 48px;
+    width: 304px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+#doctericonimage1{
+    height: 48px;
+    width: 48px;
+    background-image: url("bestdoctorimageicon.png");
+    background-size: 140%;
+    background-position: center;
+}
+.specialdoctorsubheadings{
+    font-size: 15px;
+    color: #100C08;
+    font-weight: 500;
+    padding-left: 10px;
+}
+.specialinformation{
+    font-size: 12px;
+    color: #384255;
+    padding-top: 3px;
+}
+#doctericonimage2{
+    height: 48px;
+    width: 48px;
+    background-image: url("whyus-247\ skedoc.webp");
+    background-size: 75%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#doctericonimage3{
+    height: 48px;
+    width: 48px;
+    background-image: url("Skedoc\ image\ doctor.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#doctericonimage4{
+    height: 48px;
+    width: 48px;
+    background-image: url("Document\ pad\ image\ Skedoc.png");
+    background-size: 85%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#doctericonimage5{
+    height: 48px;
+    width: 48px;
+    background-image: url("Q-A\ Quize\ image\ Skedoc.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#doctericonimage6{
+    height: 48px;
+    width: 48px;
+    background-image: url("Subs\ iamge\ skedoc\ image.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#Usersfeedbackouterdiv{
+    height: 57px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+#userfeedbackheading{
+    height: 57px;
+    width: 154px;
+    margin-left: 30px;
+}
+#usersubheading{
+    font-size: 20px;
+    font-weight: 700;
+    color: #100C08;
+    display: inline-block;
+}
+#feedbacksubheading{
+    font-size: 20px;
+    color: #f16823;
+    font-weight: 700;
+    display: inline-block;
+}
+#ViewAlldiv{
+    height: 57px;
+    width: 159px;
+    margin-right: 30px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+#ViewAllbutton{
+    height: 28px;
+    width: 159px;
+    color: #ffffff;
+    font-size: 12px;
+    background-color: #00529F;
+    border-radius: 20px;
+    border:none;
+}
+#Shareyour{
+    font-size: 12px;
+    color: #f16823;
+    font-weight: 400;
+}
+#feedbackpersonouterdiv{
+    height: 215px;
+    width: 100%;
+    /* background-color: pink; */
+    display: flex;
+    justify-content: space-evenly;
+}
+#profilepic{
+    height: 50px;
+    width: 50px;
+    background-image: url("skedoc\ feedback\ image.jpg");
+    background-size: cover;
+    border: 1px solid rgb(186, 186, 186);
+    border-radius: 50%;
+    position: relative;
+    top:-20px;
+    left: 15px;
+}
+.particularfeedbackdiv{
+    height: 172px;
+    width: 380px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin-top: 40px;
+    box-shadow: 0px 1px 5px rgb(215, 215, 215);
+}
+.particularfeedbackdiv:hover{
+    box-shadow: 0px 0px 10px 5px rgb(228, 228, 228);
+} 
+.feebackdata{
+    font-size: 12px;
+    color: #100C08;
+    padding-left: 15px;
+    line-height: 23px;
+}
+.feedbackperson{
+    font-size: 12px;
+    color: #f16823;
+    text-align: end;
+    padding-right: 22px;
+    font-weight: 700;
+    padding-top: 10px;
+}
+#profilepic2{
+    height: 50px;
+    width: 50px;
+    position: relative;
+    top: -20px;
+    left: 15px;
+    background-image: url("Skedoc\ image\ feedback.jpg");
+    background-size: cover;
+    border-radius: 50%;
+    border: 1px solid rgb(186, 186, 186);
+}
+#profilepic3{
+    height: 50px;
+    width: 50px;
+    position: relative;
+    top: -20px;
+    left: 15px;
+    background-image: url("feedback\ skedoc\ image.jpg");
+    background-size: cover;
+    border-radius: 50%;
+    border: 1px solid rgb(186, 186, 186);
+}
+#moredotsdiv{
+    height: 26px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#firstbluedot{
+    height: 10px;
+    width: 10px;
+    background-color: #00529F;
+    border-radius: 50%;
+    margin-left: 5px;
+}
+.normaldot{
+    height: 10px;
+    width: 10px;
+    background-color: #9eacc4;
+    border-radius: 50%;
+    margin-left: 5px;
+}
+#FrequentlyQuestionouterdiv{
+    height: 506px;
+    width: 100%;
+    background-color: #ffffff;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+#Frequentlyinnerdiv{
+    height: 88px;
+    width: 100%;
+    /* background-color: #1796e6; */
+    text-align: center;
+    margin-top: 10px;
+}
+#FrequentlyAsked{
+    color: #ef6a25;
+    font-size: 20px;
+    font-weight: 700;
+    display: inline-block;
+}
+#Questions{
+    font-size: 20px;
+    color: #100C08;
+    font-weight: 700;
+    display: inline-block;
+}
+.FrequentlyQuestioninfo1{
+    font-size: 12px;
+    color: #384255;
+    padding-top: 10px;
+}
+.FrequentlyQuestioninfo2{
+    font-size: 12px;
+    color: #384255;
+    padding-top: 4px;
+}
+#tyesofquestiosdiv{
+    height: 310px;
+    width: 100%;
+    /* background-color: blueviolet; */
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.Questionsanswerdiv{
+    height: 50px;
+    width: 1220px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 1px 5px rgb(215, 215, 215);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.typesofquwstions{
+    font-size: 12px;
+    color: #212529;
+    padding-left: 20px;
+}
+#downicon{
+    font-size: 14px;
+    color: #212529;
+    padding-right: 20px;
+}
+#viewallFAQ{
+    font-size: 12px;
+    color: #ffffff;
+    font-weight: 500;
+    height: 28px;
+    width: 118px;
+    background-color: #005294;
+    border-radius: 20px;
+    border: none;
+    margin-top: 20px;
+}
+#viewallFAQ:hover{
+    background-color: #139aef;
+    transition-timing-function: linear;
+    transition-duration: 0.35s;
+}
+#footer{
+    height: 472px;
+    width: 100%;
+    background-color: #005294;
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+}
+#footertopdiv{
+    height: 98px;
+    width: 1220px;
+    text-align: start;
+    border-bottom: 0.1px solid #7ea5c1;
+}
+#PopularSearches{
+    font-size: 13px;
+    color: #ffffff;
+    font-weight: 500;
+    padding-top: 20px;
+    text-decoration: underline;
+    text-underline-offset: 8px; 
+}
+#Topdoctors1{
+    font-size: 11.5px;
+    color: #ffffff;
+    font-weight: 500;
+    padding-top: 20px;
+    display: inline-block;
+}
+#Tophospitals2{
+    font-size: 11.5px;
+    color: #ffffff;
+    font-weight: 500;
+    display: inline-block;
+    padding-left: 100px;
+}
+#skedocinfoouterdiv{
+    height: 324px;
+    width: 1220px;
+    margin-top: 15px;
+    display: flex;
+}
+#skedocinfoinnerdiv1{
+    height: 324px;
+    width: 300px;
+}
+.skedocinnerheading{
+    height: 25px;
+    width: 282px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #ffffff;
+    text-align: start;
+    text-decoration: underline 0.01px;
+    text-underline-offset: 8px;
+}
+.listnames{
+    font-size: 11.5px;
+    color: #ffffff;
+    font-weight: 400;
+    text-align: start;
+    padding-top: 10px;
+}
+.listnames:hover{
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+#skedocinfoinnerdiv2{
+    height: 324px;
+    width: 500px;
+}
+#locationinnerdiv{
+    height: 299px;
+    width: 470px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.locationinfoinnerdiv{
+    height: 208px;
+    width: 156.67px;
+}
+#Westbengaldiv{
+    height: 91px;
+    width: 156.67px;
+}
+.statenames{
+    font-size: 12.5px;
+    color: #ffffff;
+    font-weight: 500;
+    height: 15px;
+    width: 156.67px;
+    text-align: start;
+    margin-top: 10px;
+}
+.districtnames{
+    font-size: 11.5px;
+    color: #ffffff;
+    font-weight: 400;
+    text-align: start;
+    padding-top: 10px;
+}
+.districtnames:hover{
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+#skedocinfoinnerdiv3{
+    height: 324px;
+    width: 476px;
+}
+.icontext{
+    font-size: 11px;
+    color: #ffffff;
+    padding-top: 10px;
+    text-align: start;
+}
+#openmail{
+    font-size: 16px;
+    margin-right: 8px;
+}
+#phoneicon{
+    font-size: 16px;
+    margin-right: 8px;
+}
+#socialmediaicondiv{
+    height: 40px;
+    width: 469px;
+    margin-top: 15px;
+    display: flex;
+}
+#socialmediaicons1{
+    height: 40px;
+    width: 40px;
+    background-image: url("facebook\ logo\ png\ skedoc.png");
+    background-size: cover;
+    background-position: center;
+}
+#socialmediaicons2{
+    height: 40px;
+    width: 40px;
+    background-image: url("X\ logo\ skedoc.png");
+    background-size: cover;
+    background-position: center;
+    margin-left: 10px;
+}
+#socialmediaicons3{
+    height: 40px;
+    width: 40px;
+    background-image: url("Linkdin\ logo\ Skedoc.png");
+    background-size: cover;
+    background-position: center;
+    margin-left: 10px;
+}
+#socialmediaicons4{
+    height: 40px;
+    width: 40px;
+    background-image: url("Youtube\ logo\ Skedoc.png");
+    background-size: cover;
+    background-position: center;
+    margin-left: 10px;
+}
+#socialmediaicons5{
+    height: 40px;
+    width: 40px;
+    background-image: url("pintrest\ logo\ skedoc.png");
+    background-size: cover;
+    background-position: center;
+    margin-left: 10px;
+}
+#socialmediaicons6{
+    height: 40px;
+    width: 40px;
+    background-image: url("instagram\ logo\ skedoc.png");
+    background-size: cover;
+    background-position: center;
+    margin-left: 10px;
+}
+#downloadapp{
+    font-size: 12px;
+    font-weight: 500;
+    color: #ffffff;
+    text-align: start;
+    padding-top: 15px;
+}
+#downloadappoouterdiv{
+    height: 39px;
+    width: 469px;
+    margin-top: 5px;
+    display: flex;
+}
+#appstorediv{
+    height: 39px;
+    width: 119px;
+    background-image: url("app\ store\ skedoc.webp");
+    background-size: cover;
+    background-position: center;
+}
+#playstorediv{
+    height: 39px;
+    width: 119px;
+    margin-left: 10px;
+     background-image: url("playstore\ image\ skedoc.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+#copyrightdiv{
+    height: 30px;
+    width: 100%;
+    font-size: 12px;
+    color: #ffffff;
+    background-color: #139aef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
